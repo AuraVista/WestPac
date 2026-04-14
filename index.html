@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jessie Li | Principal Experience Designer</title>
+  <meta name="description" content="Board-level portfolio for Jessie Li tailored to Westpac Principal Experience Designer - Business Transaction Banking." />
+  <style>
+    :root {
+      --wp-red: #d7182a;
+      --wp-red-dark: #b31222;
+      --ink: #171717;
+      --ink-2: #2a2a2a;
+      --text: #202124;
+      --muted: #63666a;
+      --line: #e7e7e7;
+      --panel: #ffffff;
+      --panel-soft: #f7f7f8;
+      --bg: #fcfbfa;
+      --shadow: 0 12px 32px rgba(0,0,0,0.06);
+      --max: 1240px;
+      --radius: 20px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    h1, h2, h3, h4, .serif {
+      font-family: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin: 0;
+    }
+
+    p { margin: 0; }
+    a { color: inherit; }
+
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(252,251,250,0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(0,0,0,0.06);
+    }
+
+    .nav-inner {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 16px 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .brand {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink);
+    }
+
+    .brand span {
+      color: var(--wp-red);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .nav-links a:hover { color: var(--ink); }
+
+    .cta {
+      background: var(--wp-red);
+      color: #fff !important;
+      padding: 10px 14px;
+      border-radius: 999px;
+    }
+
+    .section {
+      padding: 72px 28px;
+    }
+
+    .inner {
+      max-width: var(--max);
+      margin: 0 auto;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      margin-bottom: 18px;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--wp-red);
+    }
+
+    .hero {
+      padding-top: 88px;
+      padding-bottom: 54px;
+      background:
+        linear-gradient(180deg, rgba(215,24,42,0.03), rgba(215,24,42,0) 32%),
+        var(--bg);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 28px;
+      align-items: end;
+    }
+
+    .hero h1 {
+      font-size: clamp(42px, 6vw, 76px);
+      line-height: 0.98;
+      margin-bottom: 20px;
+      max-width: 900px;
+    }
+
+    .hero .sub {
+      font-size: clamp(20px, 2vw, 28px);
+      color: var(--ink-2);
+      max-width: 860px;
+      margin-bottom: 22px;
+    }
+
+    .hero .intro {
+      max-width: 820px;
+      font-size: 17px;
+      color: var(--muted);
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 28px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      border-radius: 999px;
+      padding: 13px 18px;
+      font-size: 14px;
+      font-weight: 700;
+      transition: 0.2s ease;
+      border: 1px solid transparent;
+    }
+
+    .btn-primary {
+      background: var(--wp-red);
+      color: #fff;
+      box-shadow: var(--shadow);
+    }
+
+    .btn-primary:hover { background: var(--wp-red-dark); }
+
+    .btn-secondary {
+      background: #fff;
+      color: var(--ink);
+      border-color: var(--line);
+    }
+
+    .btn-secondary:hover { border-color: var(--wp-red); color: var(--wp-red); }
+
+    .hero-side {
+      background: linear-gradient(180deg, #fff, #faf7f7);
+      border: 1px solid var(--line);
+      border-top: 4px solid var(--wp-red);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .mini-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 16px;
+      font-weight: 700;
+    }
+
+    .fit-list {
+      display: grid;
+      gap: 12px;
+    }
+
+    .fit-item {
+      display: grid;
+      grid-template-columns: 14px 1fr;
+      gap: 10px;
+      align-items: start;
+      color: var(--text);
+      font-size: 14px;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      margin-top: 7px;
+      border-radius: 50%;
+      background: var(--wp-red);
+    }
+
+    .section-head {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 28px;
+      align-items: end;
+      margin-bottom: 28px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(30px, 4vw, 50px);
+      line-height: 1.02;
+    }
+
+    .section-head p {
+      color: var(--muted);
+      font-size: 16px;
+      max-width: 760px;
+    }
+
+    .cards-4, .cards-3, .metrics, .case-grid, .leadership-grid, .close-grid {
+      display: grid;
+      gap: 18px;
+    }
+
+    .cards-4 { grid-template-columns: repeat(4, 1fr); }
+    .cards-3 { grid-template-columns: repeat(3, 1fr); }
+    .metrics { grid-template-columns: repeat(5, 1fr); }
+    .case-grid { grid-template-columns: 1.1fr 0.9fr; }
+    .leadership-grid { grid-template-columns: repeat(2, 1fr); }
+    .close-grid { grid-template-columns: 1fr 0.95fr; }
+
+    .card, .metric, .case-panel, .callout, .lead-box, .contact-box {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    .card {
+      padding: 22px;
+      background: linear-gradient(180deg, #fff, #fcfcfc);
+    }
+
+    .card h3 {
+      font-size: 20px;
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .metric {
+      padding: 24px 20px;
+    }
+
+    .metric .value {
+      font-family: "Iowan Old Style", Georgia, serif;
+      font-size: 42px;
+      line-height: 1;
+      color: var(--wp-red);
+      margin-bottom: 10px;
+    }
+
+    .metric .label {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    .metric .note {
+      font-size: 13px;
+      color: var(--text);
+    }
+
+    .case {
+      padding-top: 36px;
+      border-top: 1px solid var(--line);
+      margin-top: 36px;
+    }
+
+    .case:first-of-type {
+      border-top: none;
+      margin-top: 0;
+      padding-top: 0;
+    }
+
+    .case-title-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      align-items: end;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+
+    .case-title-row h3 {
+      font-size: clamp(28px, 3vw, 42px);
+      line-height: 1.05;
+    }
+
+    .case-tag {
+      display: inline-flex;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(215,24,42,0.08);
+      color: var(--wp-red);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .case-panel {
+      padding: 24px;
+    }
+
+    .case-panel h4 {
+      font-size: 12px;
+      color: var(--wp-red);
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      font-weight: 800;
+      margin-bottom: 12px;
+      font-family: Inter, sans-serif;
+    }
+
+    .case-panel p, .case-panel li {
+      font-size: 15px;
+      color: var(--text);
+    }
+
+    .case-panel p + p { margin-top: 10px; }
+    ul.clean {
+      margin: 0;
+      padding-left: 18px;
+      display: grid;
+      gap: 10px;
+    }
+
+    .case-stack {
+      display: grid;
+      gap: 18px;
+    }
+
+    .visual {
+      min-height: 260px;
+      border-radius: 18px;
+      border: 1px dashed rgba(215,24,42,0.32);
+      background:
+        linear-gradient(180deg, rgba(215,24,42,0.04), rgba(215,24,42,0.01)),
+        repeating-linear-gradient(90deg, #fff, #fff 32px, #faf3f4 32px, #faf3f4 33px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 24px;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .callout {
+      padding: 22px;
+      border-left: 4px solid var(--wp-red);
+      background: linear-gradient(180deg, #fff, #fff7f8);
+    }
+
+    .callout h4 {
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+
+    .callout p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .lead-box {
+      padding: 24px;
+    }
+
+    .lead-box h3 {
+      font-size: 22px;
+      margin-bottom: 12px;
+    }
+
+    .lead-box ul {
+      margin: 0;
+      padding-left: 18px;
+      display: grid;
+      gap: 10px;
+      color: var(--text);
+    }
+
+    .quote {
+      margin-top: 22px;
+      padding: 28px;
+      border-radius: var(--radius);
+      background: #1c1d20;
+      color: #fff;
+    }
+
+    .quote p {
+      font-size: clamp(22px, 2.8vw, 34px);
+      line-height: 1.2;
+      font-family: "Iowan Old Style", Georgia, serif;
+      max-width: 920px;
+    }
+
+    .contact-box {
+      padding: 28px;
+      background: linear-gradient(180deg, #fff, #fbf7f7);
+    }
+
+    .contact-box h3 {
+      font-size: 28px;
+      margin-bottom: 12px;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px 20px;
+      margin-top: 18px;
+    }
+
+    .contact-item {
+      border-top: 1px solid var(--line);
+      padding-top: 12px;
+    }
+
+    .contact-item .k {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .contact-item .v {
+      font-size: 15px;
+      color: var(--ink);
+      text-decoration: none;
+      word-break: break-word;
+    }
+
+    footer {
+      padding: 24px 28px 48px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    @media (max-width: 1100px) {
+      .hero-grid,
+      .section-head,
+      .case-grid,
+      .close-grid,
+      .leadership-grid,
+      .cards-4,
+      .cards-3,
+      .metrics { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 760px) {
+      .nav-inner { padding: 14px 18px; }
+      .section, .hero { padding-left: 18px; padding-right: 18px; }
+      .hero-grid,
+      .section-head,
+      .case-grid,
+      .close-grid,
+      .leadership-grid,
+      .cards-4,
+      .cards-3,
+      .metrics,
+      .contact-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .hero { padding-top: 54px; }
+    }
+
+    @media print {
+      .nav { position: static; }
+      .btn, .cta { display: none !important; }
+      body { background: white; }
+      .section { padding-top: 36px; padding-bottom: 36px; }
+      .card, .metric, .case-panel, .callout, .lead-box, .contact-box { box-shadow: none; }
+      .quote { background: #f2f2f2; color: #111; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="nav" aria-label="Primary">
+    <div class="nav-inner">
+      <div class="brand">Jessie Li <span>│ Principal Experience Designer</span></div>
+      <div class="nav-links">
+        <a href="#fit">Why Jessie</a>
+        <a href="#impact">Impact</a>
+        <a href="#case-studies">Case Studies</a>
+        <a href="#leadership">Leadership</a>
+        <a href="#contact" class="cta">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero section" id="top">
+    <div class="inner hero-grid">
+      <div>
+        <div class="eyebrow">Board-Level Portfolio │ Westpac Tailored</div>
+        <h1>Jessie Li</h1>
+        <p class="sub">Principal Experience Designer for complex transaction, enterprise, and regulated platform environments.</p>
+        <p class="intro">
+          I lead experience design where customer outcomes, operational efficiency, and business risk are tightly connected. My work spans regulated financial systems, business-facing platforms, internal operational tooling, and payment journeys — with a focus on multi-stream delivery, craft leadership, and measurable impact.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#case-studies">View Case Studies</a>
+          <a class="btn btn-secondary" href="tel:+61405831912">Contact</a>
+          <a class="btn btn-secondary" href="https://www.linkedin.com/in/jessielee1230/" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+      </div>
+      <aside class="hero-side" aria-label="Role alignment summary">
+        <div class="mini-label">Role Relevance Snapshot</div>
+        <div class="fit-list">
+          <div class="fit-item"><span class="dot"></span><div>Complex enterprise and regulated delivery environments</div></div>
+          <div class="fit-item"><span class="dot"></span><div>Business transaction and multi-surface workflow design</div></div>
+          <div class="fit-item"><span class="dot"></span><div>Design systems governance and quality uplift across squads</div></div>
+          <div class="fit-item"><span class="dot"></span><div>Senior stakeholder influence across Product, Engineering, and Business</div></div>
+          <div class="fit-item"><span class="dot"></span><div>Evidence-led decisions through research, testing, and analytics</div></div>
+          <div class="fit-item"><span class="dot"></span><div>Calm, accountable leadership with bias for action</div></div>
+        </div>
+      </aside>
+    </div>
+  </header>
+
+  <section class="section" id="fit">
+    <div class="inner">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Why Jessie for Westpac</div>
+          <h2>Direct relevance to Business Transaction Banking</h2>
+        </div>
+        <p>
+          This portfolio is structured to demonstrate fit for a Principal Experience Designer role operating across complex banking-adjacent systems: high-accountability environments, multi-stream delivery, regulated workflows, senior stakeholder management, and pod-level craft leadership.
+        </p>
+      </div>
+      <div class="cards-4">
+        <article class="card"><h3>Enterprise Complexity</h3><p>Led design across large-scale, multi-surface ecosystems spanning public, business-facing, and staff-facing platforms under real operational and compliance constraints.</p></article>
+        <article class="card"><h3>Transaction Logic</h3><p>Designed payment, recharge, lodgement, and assessment journeys where transaction clarity, trust, and completion quality directly affect outcomes.</p></article>
+        <article class="card"><h3>Financial & Compliance Context</h3><p>Worked on regulated financial account systems involving dormant bank deposits, superannuation, and share portfolios under legislative constraint.</p></article>
+        <article class="card"><h3>Craft Leadership</h3><p>Built design systems, led critique and review rhythms, and established standards that improved consistency, pace, and delivery quality across squads.</p></article>
+        <article class="card"><h3>Stakeholder Influence</h3><p>Partnered with Directors, General Managers, product leads, engineering teams, policy stakeholders, and operational owners to shape decisions in ambiguity.</p></article>
+        <article class="card"><h3>Multi-Stream Delivery</h3><p>Directed concurrent streams with different user groups, interaction models, and delivery dependencies without compromising experience quality.</p></article>
+        <article class="card"><h3>Research Discipline</h3><p>Used usability testing, behavioural analytics, and workshop synthesis to validate direction and reduce reliance on opinion-led decisions.</p></article>
+        <article class="card"><h3>Practical AI Use</h3><p>Applies AI responsibly in design workflows to improve synthesis, exploration, and speed, while keeping human judgement and quality standards central.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="impact">
+    <div class="inner">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Executive Impact Snapshot</div>
+          <h2>Evidence of customer, business, and operational value</h2>
+        </div>
+        <p>
+          A principal-level portfolio should be legible in metrics, not just methods. These outcomes show repeatable impact across enterprise platforms, transaction journeys, and internal operational systems.
+        </p>
+      </div>
+      <div class="metrics">
+        <article class="metric"><div class="value">65→81%</div><div class="label">Customer Satisfaction</div><div class="note">Lifted CSAT on a regulated financial account platform.</div></article>
+        <article class="metric"><div class="value">~40%</div><div class="label">Complexity Reduction</div><div class="note">Reduced operational complexity across compliance-heavy workflows.</div></article>
+        <article class="metric"><div class="value">30%</div><div class="label">Friction Reduction</div><div class="note">Reduced transaction friction across payment and recharge journeys.</div></article>
+        <article class="metric"><div class="value">35%</div><div class="label">Revenue Contribution</div><div class="note">Contributed to measurable growth through UX optimisation.</div></article>
+        <article class="metric"><div class="value">10,000+</div><div class="label">Business Users</div><div class="note">Designed business-facing transaction experiences at scale.</div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="case-studies">
+    <div class="inner">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Selected Case Studies</div>
+          <h2>Three proof points, one principal narrative</h2>
+        </div>
+        <p>
+          These case studies are selected for direct relevance to Westpac's Business Transaction Banking environment: regulated financial systems, business-facing platform design, internal operational complexity, transaction journeys, and measurable outcomes.
+        </p>
+      </div>
+
+      <article class="case">
+        <div class="case-title-row">
+          <div>
+            <div class="case-tag">Case Study 01</div> 
+            <h3><br>UCM 2.0 │ Regulated Financial Account Platform</h3>
+          </div>
+          <div class="mini-label">Public Portal │ Enterprise Dashboard │ Internal Case Management</div>
+        </div>
+        <div class="case-grid">
+          <div class="case-stack">
+            <div class="case-panel">
+              <h4>Context</h4>
+              <p>
+                Unclaimed Money Reconnect was a regulated financial account platform handling dormant bank deposits, superannuation, and share portfolios under legislative constraint. The challenge was not just digitisation. It was redesigning a fragmented service ecosystem spanning citizens, business entities, and internal operational staff.
+              </p>
+            </div>
+            <div class="case-panel">
+              <h4>What I Led</h4>
+              <ul class="clean">
+                <li>Directed end-to-end experience design across three connected surfaces with distinct users, tasks, and risk profiles.</li>
+                <li>Shaped experience strategy from discovery through to delivery in partnership with Directors, GMs, Product, Engineering, policy, and operations teams.</li>
+                <li>Established the internal design system foundations used to standardise patterns, accessibility, and interaction quality across streams.</li>
+                <li>Validated direction through usability testing with citizens, SMEs, and internal staff.</li>
+              </ul>
+            </div>
+            <div class="case-panel">
+              <h4>Impact</h4>
+              <ul class="clean">
+                <li>Lifted customer satisfaction from 65% to 81%.</li>
+                <li>Reduced operational complexity by approximately 40%.</li>
+                <li>Improved consistency and speed across a multi-stream delivery environment.</li>
+                <li>Earned the Revenue NSW Excellence Award for Customer at Heart.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="case-stack">
+            <div class="visual">
+
+ <img src="WorkflowTransformation.png" width="500px" alt="Multi-Surface Financial Platform Architecture Visual">
+
+            </div>
+            <div class="callout">
+              <h4>Why this matters for Westpac</h4>
+              <p>
+                This is directly relevant to Business Transaction Banking because it demonstrates leadership across a regulated financial system with enterprise workflows, multiple user groups, high accountability, and the need to balance customer clarity with internal operational rigour.
+              </p>
+              <br>
+          <a class="btn btn-primary" href="https://jessielee1230.github.io/UCM/" target="_blank" rel="noreferrer" >View Case Study</a>
+              <a class="btn" href="https://www.figma.com/proto/Gpr4YHx0xGrnQUy91DOtvF/UCM---Internal-Portal?node-id=1629-216896&p=f&viewport=342%2C-221%2C0.2&t=eNxr0WKHz57urmgf-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1629%3A216896&show-proto-sidebar=1&page-id=851%3A53579" target="_blank" > View Figma</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="case">
+        <div class="case-title-row">
+          <div>
+            <div class="case-tag">Case Study 02</div>
+            <h3><br>Business Transaction Platform │ Enterprise Workflow Optimisation</h3>
+          </div>
+          <div class="mini-label">Business Users │ Transaction Patterns │ Operational Efficiency</div>
+        </div>
+        <div class="case-grid">
+          <div class="case-stack">
+            <div class="case-panel">
+              <h4>Context</h4>
+              <p>
+                Across Back to School NSW and adjacent business-facing initiatives, I led the design of transaction-heavy experiences serving 10,000+ organisations. The work required translating policy and delivery constraints into usable platform logic for businesses ranging from major retailers to regional SMEs.
+              </p>
+            </div>
+            <div class="case-panel">
+              <h4>Strategic Challenge</h4>
+              <ul class="clean">
+                <li>Design transaction workflows that worked for both large enterprises and smaller operators.</li>
+                <li>Reduce administrative burden without compromising compliance and processing accuracy.</li>
+                <li>Create reusable interaction patterns capable of scaling across multiple programs.</li>
+              </ul>
+            </div>
+            <div class="case-panel">
+              <h4>Impact</h4>
+              <ul class="clean">
+                <li>Reduced redemption processing from days to minutes.</li>
+                <li>Created reusable transaction patterns adopted across 6+ state-wide initiatives.</li>
+                <li>Strengthened the business-facing platform layer through evidence-based design decisions.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="case-stack">
+            <div class="visual">
+
+ <img src="BTS.png" width="520px" alt="Business Transaction Workflow Visual">
+
+            </div>
+            <div class="callout">
+              <h4>Why this matters for Westpac</h4>
+              <p>
+                This case shows relevance to business banking environments where transaction clarity, speed, edge-case resilience, and confidence for business users matter as much as front-end usability.
+              </p>
+              <br>
+          <a class="btn btn-primary" href="https://good-design.org/projects/easing-the-cost-of-school-expenses-for-nsw-families-and-stimulating-nsw-businesses-through-the-back-to-school-voucher-program/" target="_blank" rel="noreferrer" >2023 Good Design Awards</a>
+              <a class="btn" href="https://www.figma.com/design/XkLapolERKsMy4zkZXpvW0/Back-to-School-for-Business-Provider--Main---7cf6a25-?m=auto&node-id=386-171143&t=a6huJbWNMlvE7ga2-1" target="_blank" > View Figma</a>
+
+
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="case">
+        <div class="case-title-row">
+          <div>
+            <div class="case-tag">Case Study 03</div>
+            <h3><br>Payment & Subscription Experience │ Transaction Design with Commercial Impact</h3>
+          </div>
+          <div class="mini-label">Payments │ Behavioural Analytics │ Conversion</div>
+        </div>
+        <div class="case-grid">
+          <div class="case-stack">
+            <div class="case-panel">
+              <h4>Context</h4>
+              <p>
+                At BIGO Live, I owned payment, recharge, and subscription experiences across ANZ and Pacific markets. The work sat at the point where transaction design, customer behaviour, trust, and commercial outcomes were tightly coupled.
+              </p>
+            </div>
+            <div class="case-panel">
+              <h4>What I Led</h4>
+              <ul class="clean">
+                <li>Optimised payment and recharge journeys using behavioural analytics and A/B testing.</li>
+                <li>Improved clarity in subscription and top-up workflows to reduce abandonment and friction.</li>
+                <li>Led a 10+ cross-functional team spanning UX, content, design, and operations.</li>
+              </ul>
+            </div>
+            <div class="case-panel">
+              <h4>Impact</h4>
+              <ul class="clean">
+                <li>Reduced transaction friction by 30%.</li>
+                <li>Contributed to 35% revenue growth.</li>
+                <li>Improved customer satisfaction from 53% to 86%.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="case-stack">
+            <div class="visual">
+
+  <img src="MonetisationFlow.png" width="520px" alt="Payment Journey Optimisation Framework">
+
+            </div>
+            <div class="callout">
+              <h4>Why this matters for Westpac</h4>
+              <p>
+                This case strengthens banking relevance by showing fluency in transaction behaviour, evidence-led optimisation, and the commercial consequences of design decisions in payment-related experiences.
+              </p>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="leadership">
+    <div class="inner">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Design Leadership & Craft Uplift</div>
+          <h2>Principal-level impact beyond individual delivery</h2>
+        </div>
+        <p>
+          The strongest signal for a principal role is not just shipping work. It is improving how teams operate, how quality is maintained, and how design earns trust across a business.
+        </p>
+      </div>
+      <div class="leadership-grid">
+        <div class="lead-box">
+          <h3>How I uplift practice</h3>
+          <ul>
+            <li>Established organisation-wide design process frameworks endorsed by executive leadership.</li>
+            <li>Built internal design systems that improved consistency, reduced rework, and accelerated delivery quality.</li>
+            <li>Led structured critique, design reviews, and mentoring rhythms across squads.</li>
+            <li>Raised standards in accessibility, workflow clarity, and evidence-based decision making.</li>
+          </ul>
+        </div>
+        <div class="lead-box">
+          <h3>How I lead in ambiguity</h3>
+          <ul>
+            <li>Partner calmly with Product, Engineering, Business, and operational leaders.</li>
+            <li>Create clarity where briefs are incomplete, fragmented, or politically complex.</li>
+            <li>Balance speed with rigour so teams can move without compromising experience quality.</li>
+            <li>Use coaching, not noise, to lift the performance of others.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="quote" aria-label="Leadership philosophy quote">
+        <p>My leadership style is calm, accountable, and evidence-led. I build clarity in ambiguity, raise quality without drama, and help teams move faster by making the right decisions easier to see.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="inner close-grid">
+      <div>
+        <div class="eyebrow">Working Style</div>
+        <h2 style="font-size:clamp(30px,4vw,50px); line-height:1.02; margin-bottom:16px;">Boardroom-safe, delivery-ready, and built for complex environments</h2>
+        <p style="color:var(--muted); font-size:16px; max-width:720px; margin-bottom:18px;">
+          I work best where complexity is real, the stakes are high, and experience quality matters to both customers and the business. My default mode is disciplined collaboration: clear thinking, practical decisions, strong standards, and shared ownership with the teams delivering the work.
+        </p>
+        <div class="callout">
+          <h4>Availability</h4>
+          <p>Available to discuss how I can contribute to Westpac's Business Transaction Banking design practice in Sydney.</p>
+        </div>
+      </div>
+      <div class="contact-box">
+        <div class="mini-label">Contact</div>
+        <h3>Jessie Li</h3>
+        <p style="color:var(--muted); font-size:15px;">Principal Experience Designer │ Enterprise Platforms, Transaction Journeys, Design Leadership</p>
+        <div class="contact-grid">
+          <div class="contact-item"><div class="k">Email</div><a class="v" href="mailto:jessielee1230@gmail.com">jessielee1230@gmail.com</a></div>
+          <div class="contact-item"><div class="k">Phone</div><a class="v" href="tel:+61405831912">0405 831 912</a></div>
+          <div class="contact-item"><div class="k">LinkedIn</div><a class="v" href="https://www.linkedin.com/in/jessielee1230/" target="_blank" rel="noreferrer">linkedin.com/in/jessielee1230</a></div>
+          <div class="contact-item"><div class="k">Portfolio</div><a class="v" href="https://auradesignsyd.notion.site" target="_blank" rel="noreferrer">auradesignsyd.notion.site</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="inner">Tailored board-level portfolio concept for Westpac │ Principal Experience Designer — Business Transaction Banking</div>
+  </footer>
+</body>
+</html>
